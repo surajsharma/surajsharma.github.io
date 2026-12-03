@@ -21,7 +21,7 @@ hh replaces the guess with a (bayesian) measurement, checkpoints every finished 
 
 <div style="aspect-ratio:16/9">
   <iframe
-    src="https://www.youtube-nocookie.com/embed/mrK3h0IyAk4?controls=0&disablekb=1&fs=0"
+    src="https://www.youtube-nocookie.com/embed/a_zw1O4Mwy4?controls=0&disablekb=1&fs=0"
     title="hh - bayesian-optimized agentic testing"
     loading="lazy"
     style="width:100%;height:100%;border:0"
