@@ -31,7 +31,7 @@ export const FOOOTER_LINKS = [
   },
   {
     title: "x/twitter",
-    path: "https://x.com/zeroiseven",
+    path: "https://x.com/notevenzero",
   },
   {
     title: "LinkedIn",
