@@ -9,7 +9,7 @@
       "type": "image/x-icon"
     },
     {
-      "src": "/images/e0_4.png",
+      "src": "/images/e0_0.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
@@ -21,7 +21,7 @@
   "theme_color": "#2bbc8a",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "categories": ["portfolio", "development", "technology"],
+  "categories": ["software", "portfolio", "development", "technology"],
   "lang": "en-GB",
   "dir": "ltr"
 }
